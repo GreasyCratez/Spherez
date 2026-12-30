@@ -1,0 +1,18 @@
+{
+  "name": "Spherez",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.0",
+  "sdk-version": "1.2",
+  "format": "vst2",
+  "kind": "instrument",
+  "uid": "Sphz",
+  "numInputs": 0,
+  "numOutputs": 2,
+  "category": "Synth",
+  "file32": "VST/spherez-arm32.so",
+  "file64": "VST/spherez-arm64.so",
+  "description": "Six-voice wavetable drone and chord synth: every voice travels its own way through a ball of 27 waves that wraps in three directions. Six low-frequency oscillators that double as envelopes, 26 chord spreads, scales, 14 built-in spheres and one cut from your own WAV file.",
+  "author": "GreasyCratez",
+  "url": "https://greasy.wtf/cratez",
+  "license": "MIT"
+}

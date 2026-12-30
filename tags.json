@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "spherez",
+  "kind": "instrument",
+  "style": "wavetable",
+  "family": "Synth",
+  "tags": ["digital", "drone", "polyphonic", "chords", "pads", "sequencer"],
+  "clap": ["instrument", "synthesizer", "stereo"],
+  "vst3": "Instrument|Synth"
+}
