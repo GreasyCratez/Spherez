@@ -23,7 +23,7 @@ The panel is our own drawing of a black module: silver rails, white wiring, the 
 middle. The lamps and sliders above the ring show each voice; change them on the VOICES pages.
 - **CHORD**: 26 spreads, scales (none, major, harmonic minor, semitones), detune, glide, attack, release, space.
 - **OWN WAVES**: copy WAV files to a folder `Spherez Waves` at the top of the drive (two examples come with the
-  plugin), press Rescan Files, turn Sphere to Own Wave.
+  plugin), or to `Content/Banks` inside the plugin folder (an update replaces it, keep a copy), press Rescan Files, turn Sphere to Own Wave.
 - 36 programs; 14 built-in spheres made by code.
 
 ## Not there
@@ -44,6 +44,7 @@ a drive. It is an instrument, so it does not run on the MPC Sample.
 
 ## Changes
 
+- 0.1.1: also finds your WAV files in `Content/Banks` in the plugin folder. Tested on the MPC Key 61 (MPC OS 3.11.0.12).
 - 0.1.0: first public release.
 
 ## Contact

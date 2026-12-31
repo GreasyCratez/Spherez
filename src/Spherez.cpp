@@ -239,7 +239,7 @@ public:
     {
         mpc::PluginInfo i;
         i.name = "Spherez"; i.vendor = "GreasyCratez"; i.uniqueId = MPC_FOURCC('S','p','h','z');
-        i.version = 1000; i.isInstrument = true; i.numInputs = 0; i.numOutputs = 2;
+        i.version = 1010; i.isInstrument = true; i.numInputs = 0; i.numOutputs = 2;
         return i;
     }
     explicit Spherez(bool startThread = true) : mpc::Plugin(makeInfo())
@@ -334,6 +334,8 @@ public:
         const size_t b = a == std::string::npos || a == 0 ? std::string::npos : folder_.find_last_of('/', a - 1);
         if (b != std::string::npos) d.push_back(folder_.substr(0, b) + "/Spherez Waves");
 #endif
+        d.push_back(folder_ + "/Content/Banks");                          // the GreasyCratez standard place
+        d.push_back(folder_ + "/Banks");
         return d;
     }
     void workerRound()
